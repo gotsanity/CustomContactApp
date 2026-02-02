@@ -39,7 +39,6 @@
             lblLastName = new Label();
             txtFirstName = new TextBox();
             lblFirstName = new Label();
-            lbContacts = new ListBox();
             gbContact.SuspendLayout();
             SuspendLayout();
             // 
@@ -157,23 +156,12 @@
             lblFirstName.TabIndex = 0;
             lblFirstName.Text = "First Name";
             // 
-            // lbContacts
-            // 
-            lbContacts.FormattingEnabled = true;
-            lbContacts.Items.AddRange(new object[] { "test 1", "test 2", "test 3" });
-            lbContacts.Location = new Point(12, 218);
-            lbContacts.Name = "lbContacts";
-            lbContacts.Size = new Size(478, 229);
-            lbContacts.TabIndex = 1;
-            lbContacts.Click += lbContacts_Click;
-            // 
             // ContactForm
             // 
             AcceptButton = btnSave;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(499, 461);
-            Controls.Add(lbContacts);
             Controls.Add(gbContact);
             Name = "ContactForm";
             Text = "Contacts";
@@ -196,7 +184,6 @@
         private TextBox txtPhone;
         private Label lblPhone;
         private Button btnSave;
-        private ListBox lbContacts;
         private Button btnClear;
     }
 }
